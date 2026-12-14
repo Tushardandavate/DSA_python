@@ -50,3 +50,8 @@ if __name__ == "__main__":
 
 
 armstrongno(num)
+
+
+
+# Time complexity : o (logn)
+# Space complexity : O(1)

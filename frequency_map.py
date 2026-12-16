@@ -28,8 +28,10 @@ n= len(nums)
 
 for i in range(0,n):
     hash_map[nums[i]]=hash_map.get(nums[i],0)+1
+    
+    #.get() is a built-in dictionary method used to access the value of a key safely.
 
-
+# syntax :dictionary.get(key, default_value)
 
 print(hash_map)    
 

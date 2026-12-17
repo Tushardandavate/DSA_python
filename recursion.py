@@ -15,6 +15,21 @@
 
 # In simple words, the recursive call happens first, and the remaining statements execute after the recursive call returns.
 
+
+def fun(n):
+    if n == 0:
+        return
+
+    print(n)
+    fun(n - 1)
+
 # Tail Recursion: When a recursive function calls itself as its last operation, it is called Tail Recursion.
 
 # In simple words, the recursive call is the last statement executed by the function.
+
+def count(n):
+    if n == 0:
+        return
+
+    print(n)
+    count(n - 1)

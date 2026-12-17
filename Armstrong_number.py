@@ -55,3 +55,35 @@ armstrongno(num)
 
 # Time complexity : o (logn)
 # Space complexity : O(1)
+
+
+
+
+
+# n=123
+def armstrong_number(n):
+     n = num 
+     num_str = str(num)
+     digits = len(num)
+
+     sum = 0 
+
+     while num > 0:
+          last_digits = num % 10 
+          sum = sum + last_digit ** digits
+          num = num // 10
+
+
+    
+     if n == sum:
+         print("Armstrong number")
+
+     else:
+         print("Not A Armstrong")     
+      
+
+
+
+
+print(armstrong_number(12354))     
+     

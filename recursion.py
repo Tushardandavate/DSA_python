@@ -1,6 +1,20 @@
-def greet():
-    print("Anirudha...")
-    greet()
+# 1. What is Recursion?
+# Recursion is a programming technique in which a function calls itself to solve a problem.
+
+# Instead of solving the entire problem at once, we break it into smaller versions of the same problem.
 
 
-print(greet())
+# A recursive function has two important components:
+# 1. Base Case: The condition that stops recursion.
+# 2. Recursive Case: The part where a function calls itself.
+# Remember: Without a base case, recursion can continue indefinitely until Python raises a RecursionError.
+
+
+# 1. Head Recursion
+# Head Recursion: When a recursive function calls itself before executing the remaining operations, it is called Head Recursion.
+
+# In simple words, the recursive call happens first, and the remaining statements execute after the recursive call returns.
+
+# Tail Recursion: When a recursive function calls itself as its last operation, it is called Tail Recursion.
+
+# In simple words, the recursive call is the last statement executed by the function.

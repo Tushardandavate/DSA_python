@@ -28,8 +28,69 @@ def fun(n):
 # In simple words, the recursive call is the last statement executed by the function.
 
 def count(n):
-    if n == 0:
+    if n == 0:                                                                           
         return
 
     print(n)
     count(n - 1)
+
+
+# Recursion using parameterss
+# When we pass values as arguments to a recursive function and update those values in every recursive call, it is called recursion using parameters.
+# 
+def print_num(i, n):
+
+    if i > n:
+        return
+
+    print(i)
+
+    print_num(i + 1, n)
+
+
+print_num(1, 5)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -51,8 +51,27 @@ def print_num(i, n):
 print_num(1, 5)
 
 
+# functional recursion : we return the values
 
+def func(n):
+    if n==1:
+        return 1
+    return n + func(n-1)
 
+# Time complexity : o(n)
+# Space complexity : o(n) -> Stack spaced
+
+# Factorial using recursion
+def fact(n):
+    if n==1 or n==0:
+        return 1
+    return n * fact(n-1)
+        
+
+print(fact(5))
+
+# Time complexity : o(n)
+# Space complexity : o(n) -> Stack spaced
 
 
 
